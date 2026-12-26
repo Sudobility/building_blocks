@@ -72,6 +72,8 @@ PROJECTS=(
     "../consumables_pages_rn:0"
     "../entity_pages:0"
     "../entity_pages_rn:0"
+    "../mcp_pages:0"
+    "../mcp_pages_rn:0"
     "../ratelimit_pages:0"
     "../resources_pages:0"
     "../resources_pages_rn:0"
