@@ -61,6 +61,7 @@ PROJECTS=(
     # The RevenueCat adapters moved out of subscription_lib into these pages
     # packages, and di_web/di_rn now consume them, so they must publish first.
     # Level 4: Depends on levels 0-3
+    "../mcp_service:0"
     "../building_blocks:0"
     "../building_blocks_rn:60"
     # Level 5: entity_pages / entity_pages_rn now host
