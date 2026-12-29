@@ -30,6 +30,7 @@ PROJECTS=(
     "../seo_lib:0"
     "../design_system:0"
     "../windows_canvas_rn:0"
+    "../threejs_windows:0"
     "../guard_worker:60"
     # Level 1: Depends only on level 0 packages
     "../di:0"
@@ -68,17 +69,13 @@ PROJECTS=(
     # SudobilityAppWithFirebaseAuthAndEntities, which composes building_blocks'
     # app shell, so they must publish after building_blocks/building_blocks_rn
     # (and after subscription_pages, which they also consume).
+    "../ui:60"
     "../consumables_pages:0"
-    "../consumables_pages_rn:0"
     "../entity_pages:0"
-    "../entity_pages_rn:0"
     "../mcp_pages:0"
-    "../mcp_pages_rn:0"
     "../ratelimit_pages:0"
     "../resources_pages:0"
-    "../resources_pages_rn:0"
     "../subscription_pages:0"
-    "../subscription_pages_rn:0"
 )
 
 # Source reusable script: prefer local workflows repo, fall back to GitHub
