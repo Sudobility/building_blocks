@@ -27,11 +27,12 @@ PROJECTS=(
     "../sudobility_dockerized:0"
     # Level 0: No internal @sudobility dependencies
     "../types:0"
-    "../seo_lib:0"
     "../design_system:0"
-    "../windows_canvas_rn:0"
+    "../guard_worker:0"
+    "../native_modules_rn:0"
+    "../seo_lib:0"
     "../threejs_windows:0"
-    "../guard_worker:60"
+    "../windows_canvas_rn:60"
     # Level 1: Depends only on level 0 packages
     "../di:0"
     "../mail_box_components:0"
