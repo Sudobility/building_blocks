@@ -7,11 +7,11 @@
       "devDependencies": {
         "@eslint/js": "~10.0.1",
         "@heroicons/react": "~2.2.0",
-        "@sudobility/auth_lib": ">=0.0.135",
+        "@sudobility/auth_lib": ">=0.0.136",
         "@sudobility/components": "^5.3.85",
         "@sudobility/design": "^1.1.73",
         "@sudobility/di": "^1.5.92",
-        "@sudobility/di_web": "^0.1.298",
+        "@sudobility/di_web": "^0.1.299",
         "@sudobility/navigation": ">=0.0.3",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
@@ -55,7 +55,7 @@
         "@sudobility/components": "^5.3.85",
         "@sudobility/design": "^1.1.73",
         "@sudobility/di": "*",
-        "@sudobility/di_web": "^0.1.298",
+        "@sudobility/di_web": "^0.1.299",
         "@sudobility/navigation": ">=0.0.3",
         "@sudobility/types": "*",
         "@sudobility/web3-components": "*",
@@ -485,7 +485,7 @@
 
     "@standard-schema/utils": ["@standard-schema/utils@0.3.0", "", {}, "sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g=="],
 
-    "@sudobility/auth_lib": ["@sudobility/auth_lib@0.0.135", "https://npm.pkg.github.com/download/@sudobility/auth_lib/0.0.135/54475baca7eb34e2abaa25a4f3e13ccc1525fe5f", { "peerDependencies": { "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/auth": ">=18.0.0", "@sudobility/di": "^1.5.92", "@sudobility/types": "^1.11.3", "@tanstack/react-query": "^5.0.0", "firebase": "^12.7.0", "react": "^18.0.0 || ^19.0.0" } }, "sha512-qtyX9uQukASFM8DignHpaCBp51MMMzTajZ7mYdmC8rlY2r3exKNjZ1GgZ/lW41Ec/Se4MGR+3lw0tbbxIF7uKA=="],
+    "@sudobility/auth_lib": ["@sudobility/auth_lib@0.0.136", "https://npm.pkg.github.com/download/@sudobility/auth_lib/0.0.136/c6d421aa6a3b92d6818fff2d7f9ce397a99c08e8", { "peerDependencies": { "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/auth": ">=18.0.0", "@sudobility/di": "^1.5.92", "@sudobility/types": "^1.11.3", "@tanstack/react-query": "^5.0.0", "firebase": "^12.7.0", "react": "^18.0.0 || ^19.0.0" } }, "sha512-CtcXAv3f/bhFdAIl2uJZakYar6XHib4AB9cJuvy2PYlvMT/q1bXxF2lQOn90lgY62uJ4L57CcY9KUAJtq2i6UA=="],
 
     "@sudobility/components": ["@sudobility/components@5.3.85", "https://npm.pkg.github.com/download/@sudobility/components/5.3.85/a7458b4f72dda0106ac5831c6698bb1d3ac9d325", { "dependencies": { "jsqr": "^1.4.0" }, "optionalDependencies": { "@rollup/rollup-linux-x64-gnu": "4.52.5", "@rollup/rollup-linux-x64-musl": "4.52.5" }, "peerDependencies": { "@heroicons/react": ">=2.0.0", "@radix-ui/react-alert-dialog": ">=1.0.0", "@radix-ui/react-dialog": ">=1.0.0", "@radix-ui/react-label": ">=2.0.0", "@radix-ui/react-select": ">=2.0.0", "@radix-ui/react-slot": ">=1.0.0", "@radix-ui/react-switch": ">=1.0.0", "@radix-ui/react-tabs": ">=1.0.0", "@revenuecat/purchases-js": "^1.0.0", "@sudobility/design": "^1.1.73", "@sudobility/di": "^1.5.92", "@sudobility/types": "^1.11.3", "class-variance-authority": ">=0.7.0", "clsx": ">=2.0.0", "firebase": "^12.0.0", "i18next": ">=23.0.0", "react": ">=18.0.0", "react-dom": ">=18.0.0", "react-i18next": ">=14.0.0", "react-router-dom": ">=6.0.0", "recharts": "^3.0.0", "tailwind-merge": ">=2.0.0", "web-vitals": ">=3.0.0" } }, "sha512-pJmNhTpfJuCIuJQ3+cOMZwyaEZNQbjfMm/MRx0ZMEq6uR++CA2UyqV2/b24xPBD/G51yNxjgF5GlU+XzQld3pA=="],
 
@@ -493,7 +493,7 @@
 
     "@sudobility/di": ["@sudobility/di@1.5.92", "https://npm.pkg.github.com/download/@sudobility/di/1.5.92/1823a97dff47af21df45b7d1a89c22894605ba49", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.3", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-k/vW6Ih1ZXfy7hTk2o1SDl7B5uM/AK9ITrDwpazc9ioV5VK62zfUwXUCSUuYnSUTHUlv73lcrBzEe2vn5KIwSw=="],
 
-    "@sudobility/di_web": ["@sudobility/di_web@0.1.298", "https://npm.pkg.github.com/download/@sudobility/di_web/0.1.298/18b21baccdc9d38761e82a2136d9880ad2250e09", { "peerDependencies": { "@sudobility/components": "^5.3.83", "@sudobility/di": "^1.5.92", "@sudobility/types": "^1.11.3", "react": "^18.0.0 || ^19.0.0", "vite": "^5.0.0 || ^6.0.0 || ^7.0.0" } }, "sha512-2sXinl7iJunZ5khdV45XfOBewuoCm3lG9ybSiv8rz5hIgiJmREbvPf/u/Xu0ACkxs5PQ+wqnAddKRk+uA242aQ=="],
+    "@sudobility/di_web": ["@sudobility/di_web@0.1.299", "https://npm.pkg.github.com/download/@sudobility/di_web/0.1.299/7b6294fe04c9884ea6b9d1ac624f2ea789e6abcc", { "peerDependencies": { "@sudobility/components": "^5.3.85", "@sudobility/di": "^1.5.92", "@sudobility/types": "^1.11.3", "react": "^18.0.0 || ^19.0.0", "vite": "^5.0.0 || ^6.0.0 || ^7.0.0" } }, "sha512-wyvGAHWkDwUbNs3AkDlY9AETBFxmntsy3Gsgq70EFQU79yQJJNmYpHQkU3QIAiIohp/pk55ULF0pTxHGncnl/A=="],
 
     "@sudobility/navigation": ["@sudobility/navigation@0.0.3", "https://npm.pkg.github.com/download/@sudobility/navigation/0.0.3/4a4bde1bea75495512ab294980390ae2b4a911e5", { "peerDependencies": { "zustand": ">=5.0.0" } }, "sha512-7XjaI0PDiKegvvTbB/HvkpgfZPHhnMTjcAFgXlLBbjjNMmde0B4otun+6rlh2xIHAEpPal/u72RC7oZ6Y7lt9g=="],
 
