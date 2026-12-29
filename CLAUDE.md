@@ -57,7 +57,8 @@ Optional-package components are passed in as props, never imported, to keep peer
 `HelmetProvider > I18nextProvider > ThemeProvider > NetworkProvider > QueryClientProvider >
 ToastProvider > [AppProviders] > BrowserRouter > [PageTracker + Suspense + Toasts + InfoBanner]`.
 `SudobilityAppWithFirebaseAuth` adds `AuthProvider > ApiProvider` inside AppProviders.
-`InfoBanner` is imported from `@sudobility/di_web`.
+`InfoBanner` is imported from `@sudobility/di_web` (an optional peer: only the app wrappers
+import it, so an app that uses `SudobilityApp*` installs it).
 
 ### Styling
 Tailwind via `@sudobility/design` tokens (`text-theme-*`, `bg-theme-*`, `dark:` variants).
