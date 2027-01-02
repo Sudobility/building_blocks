@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/building_blocks",
-  "version": "0.0.407",
+  "version": "0.0.408",
   "description": "Higher-level shared UI building blocks for Sudobility apps",
   "type": "module",
   "sideEffects": false,
@@ -38,7 +38,7 @@
   },
   "peerDependencies": {
     "@heroicons/react": "^2.0.0",
-    "@sudobility/components": "^5.3.90",
+    "@sudobility/components": "^5.3.92",
     "@sudobility/design": "^1.1.74",
     "@sudobility/di_web": "^0.1.300",
     "@sudobility/navigation": ">=0.0.3",
@@ -87,7 +87,7 @@
     "@eslint/js": "~10.0.1",
     "@heroicons/react": "~2.2.0",
     "@sudobility/auth_lib": ">=0.0.136",
-    "@sudobility/components": "^5.3.90",
+    "@sudobility/components": "^5.3.92",
     "@sudobility/design": "^1.1.74",
     "@sudobility/di": "^1.5.92",
     "@sudobility/di_web": "^0.1.300",
